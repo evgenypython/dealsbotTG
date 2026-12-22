@@ -1,0 +1,36 @@
+2026-12-21 21:32:29,790 INFO deals.bot: Deals bot started
+2026-12-21 21:32:29,791 INFO aiogram.dispatcher: Start polling
+2026-12-21 21:32:29,894 INFO aiogram.dispatcher: Run polling for bot @skidkiozonwbot id=9258648237 - 'скидки wb ozon'
+2026-12-21 21:32:31,730 INFO deals.browser: Chrome-контекст запущен
+2026-12-21 21:32:31,733 INFO deals.browser: Chrome-контекст прогрет
+2026-12-21 21:33:29,799 INFO deals.bot: refresh start: deals + promos, interval=4 h
+2026-12-21 21:33:32,084 INFO deals.bot: promos sync: total=121 new=0
+2026-12-21 21:33:32,086 INFO deals.bot: deals refresh: users=2 with_watches=0
+2026-12-21 21:33:32,086 INFO deals.bot: refresh done in 2.3s
+2026-12-21 21:35:24,233 INFO aiogram.event: Update id=587025851 is handled. Duration 336 ms by bot id=9258648237
+2026-12-21 21:35:24,354 INFO aiogram.event: Update id=587025852 is handled. Duration 379 ms by bot id=9258648237
+2026-12-21 21:35:30,294 INFO aiogram.event: Update id=587025853 is handled. Duration 360 ms by bot id=9258648237
+2026-12-21 21:35:34,624 INFO aiogram.event: Update id=587025854 is handled. Duration 206 ms by bot id=9258648237
+2026-12-21 21:35:36,717 INFO aiogram.event: Update id=587025855 is handled. Duration 192 ms by bot id=9258648237
+2026-12-21 21:35:45,276 INFO aiogram.event: Update id=587025856 is handled. Duration 4206 ms by bot id=9258648237
+2026-12-21 21:36:11,276 INFO aiogram.event: Update id=587025857 is handled. Duration 132 ms by bot id=9258648237
+2026-12-21 21:36:39,549 INFO aiogram.event: Update id=587025858 is handled. Duration 145 ms by bot id=9258648237
+2026-12-22 01:33:32,102 INFO deals.bot: refresh start: deals + promos, interval=4 h
+2026-12-22 01:33:33,679 INFO deals.bot: promos sync: total=119 new=1
+2026-12-22 01:33:33,680 INFO deals.bot: deals refresh: users=2 with_watches=0
+2026-12-22 01:33:33,680 INFO deals.bot: refresh done in 1.6s
+2026-12-22 05:33:33,689 INFO deals.bot: refresh start: deals + promos, interval=4 h
+2026-12-22 05:33:34,249 INFO deals.bot: promos sync: total=119 new=0
+2026-12-22 05:33:34,250 INFO deals.bot: deals refresh: users=2 with_watches=0
+2026-12-22 05:33:34,251 INFO deals.bot: refresh done in 0.6s
+2026-12-22 09:33:34,263 INFO deals.bot: refresh start: deals + promos, interval=4 h
+2026-12-22 09:33:34,805 INFO deals.bot: promos sync: total=119 new=0
+2026-12-22 09:33:34,806 INFO deals.bot: deals refresh: users=2 with_watches=0
+2026-12-22 09:33:34,806 INFO deals.bot: refresh done in 0.5s
+2026-12-22 09:51:05,972 INFO aiogram.event: Update id=587025859 is handled. Duration 1501 ms by bot id=9258648237
+2026-12-22 09:51:09,796 INFO aiogram.event: Update id=587025860 is handled. Duration 181 ms by bot id=9258648237
+2026-12-22 09:51:15,317 INFO aiogram.event: Update id=587025861 is handled. Duration 783 ms by bot id=9258648237
+2026-12-22 10:24:07,447 WARNING deals.browser: Chrome-контекст закрылся — пересоздам при следующем запросе
+2026-12-22 12:07:05,368 ERROR aiogram.dispatcher: Failed to fetch updates - TelegramNetworkError: HTTP Client says - Request timeout error
+2026-12-22 12:07:05,369 WARNING aiogram.dispatcher: Sleep for 1.000000 seconds and try again... (tryings = 0, bot id = 9258648237)
+2026-12-22 12:07:16,603 INFO aiogram.dispatcher: Connection established (tryings = 1, bot id = 9258648237)

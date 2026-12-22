@@ -1,0 +1,6 @@
+__pycache__/
+*.pyc
+*.bak-*
+token.txt
+deals.db
+chrome_profile/
